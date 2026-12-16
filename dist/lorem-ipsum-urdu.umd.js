@@ -910,7 +910,7 @@ function build(o) {
 
 /**
  * Makes placeholder text.
- * @param {import('../types/index').LoremOptions} [options]
+ * @param {object} [options] see LoremOptions in types/index.d.ts
  * @returns {string | string[]}
  */
 function lorem(options = {}) {
