@@ -567,7 +567,7 @@ const AUX_SINGULAR = `
 const AUX_PLURAL = `
 ہیں|hain
 تھے|thay
-ہوں گے|honge
+ہوں گے|hon ge
 `;
 
 function parseList(block, role) {
