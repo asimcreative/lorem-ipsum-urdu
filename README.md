@@ -2,7 +2,6 @@
 
 Urdu lorem ipsum for designers and developers: Urdu placeholder text and dummy text in Urdu script (اردو) or Roman Urdu, as words, sentences, paragraphs or list items. Real everyday Urdu words, Urdu punctuation (۔ ، ؟), HTML tags, seeds for repeatable text, a right-to-left preview site with a copy button, a JavaScript library and a CLI. No dependencies.
 
-[![npm](https://img.shields.io/npm/v/@asimcreative/lorem-ipsum-urdu.svg)](https://www.npmjs.com/package/@asimcreative/lorem-ipsum-urdu)
 [![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json)
 [![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts)
 [![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl)
@@ -36,8 +35,10 @@ paragraphs(1, { startWithClassic: true, roman: true });
 ## Install
 
 ```bash
-npm install @asimcreative/lorem-ipsum-urdu
+npm install github:asimcreative/lorem-ipsum-urdu
 ```
+
+Not on npm yet, so npm installs it straight from GitHub.
 
 ```js
 import { lorem, words, sentences, paragraphs, items } from '@asimcreative/lorem-ipsum-urdu';
@@ -48,7 +49,7 @@ const { paragraphs } = require('@asimcreative/lorem-ipsum-urdu');
 ### Script tag
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/@asimcreative/lorem-ipsum-urdu@1/dist/lorem-ipsum-urdu.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/asimcreative/lorem-ipsum-urdu@v1.0.1/dist/lorem-ipsum-urdu.umd.js"></script>
 <script>
   document.querySelector('#intro').textContent = loremUrdu.sentences(2);
 </script>
@@ -112,10 +113,10 @@ How the units join: words and sentences with spaces, paragraphs with a blank lin
 ## Command line
 
 ```bash
-npx @asimcreative/lorem-ipsum-urdu 3 paragraphs --classic
+npx github:asimcreative/lorem-ipsum-urdu 3 paragraphs --classic
 ```
 
-Installed globally (`npm i -g @asimcreative/lorem-ipsum-urdu`) the command is `lorem-urdu`:
+Installed globally (`npm install -g github:asimcreative/lorem-ipsum-urdu`) the command is `lorem-urdu`:
 
 ```bash
 lorem-urdu 12 words --roman
