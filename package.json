@@ -1,6 +1,6 @@
 {
   "name": "@asimcreative/lorem-ipsum-urdu",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Urdu lorem ipsum: placeholder and dummy text in Urdu script or Roman Urdu. Words, sentences, paragraphs and list items with Urdu punctuation, HTML tags, seeds for repeatable output and a CLI. No dependencies.",
   "type": "module",
   "main": "dist/lorem-ipsum-urdu.umd.js",

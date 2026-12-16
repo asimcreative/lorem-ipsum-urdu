@@ -1,4 +1,4 @@
-/*! lorem-ipsum-urdu v1.0.0 | MIT License | (c) 2026 Muhammad Asim Saleem | https://github.com/asimcreative/lorem-ipsum-urdu */
+/*! lorem-ipsum-urdu v1.0.1 | MIT License | (c) 2026 Muhammad Asim Saleem | https://github.com/asimcreative/lorem-ipsum-urdu */
 
 // ---- src/random.js ----
 
