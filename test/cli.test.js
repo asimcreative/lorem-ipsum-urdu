@@ -1,0 +1,63 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { lorem, CLASSIC } from '../src/index.js';
+
+const BIN = fileURLToPath(new URL('../bin/lorem-urdu.js', import.meta.url));
+
+function run(...args) {
+  const r = spawnSync(process.execPath, [BIN, ...args], { encoding: 'utf8' });
+  return { code: r.status, out: r.stdout, err: r.stderr };
+}
+
+test('defaults to three Urdu paragraphs', () => {
+  const { code, out } = run('--seed', '1');
+  assert.equal(code, 0);
+  assert.equal(out, lorem({ seed: 1 }) + '\n');
+  assert.equal(out.trim().split('\n\n').length, 3);
+});
+
+test('count and units in any order', () => {
+  assert.equal(run('5', 'words', '-s', '9').out, lorem({ count: 5, units: 'words', seed: 9 }) + '\n');
+  assert.equal(run('words', '5', '-s', '9').out, lorem({ count: 5, units: 'words', seed: 9 }) + '\n');
+});
+
+test('string seeds work too', () => {
+  assert.equal(run('2', 'sentences', '--seed', 'lahore').out, lorem({ count: 2, units: 'sentences', seed: 'lahore' }) + '\n');
+});
+
+test('roman, html, ol and attrs', () => {
+  const { out } = run('3', 'items', '--roman', '--html', '--ol', '--attrs', '-s', '2');
+  assert.equal(out, lorem({ count: 3, units: 'items', roman: true, html: true, listTag: 'ol', attributes: true, seed: 2 }) + '\n');
+  assert.ok(out.startsWith('<ol lang="ur-Latn" dir="ltr">'));
+});
+
+test('--tag implies --html', () => {
+  assert.match(run('1', 'paragraphs', '--tag', 'h2').out, /^<h2>.+<\/h2>\n$/u);
+});
+
+test('--classic and --opening', () => {
+  assert.ok(run('1', 'paragraph', '--classic').out.startsWith(CLASSIC.ur));
+  assert.ok(run('1', 'paragraph', '-c', '-r').out.startsWith(CLASSIC.roman));
+  assert.equal(run('1', 'sentence', '--opening', 'نیا متن۔').out, 'نیا متن۔\n');
+});
+
+test('--json prints an array', () => {
+  const list = JSON.parse(run('4', 'sentences', '--json', '-s', '3').out);
+  assert.deepEqual(list, lorem({ count: 4, units: 'sentences', format: 'array', seed: 3 }));
+});
+
+test('help and version', () => {
+  assert.match(run('--help').out, /Usage: lorem-urdu/);
+  assert.match(run('-v').out, /^\d+\.\d+\.\d+\n$/);
+});
+
+test('errors exit with code 1', () => {
+  const bad = run('3', 'pages');
+  assert.equal(bad.code, 1);
+  assert.match(bad.err, /unknown units/);
+  assert.equal(run('--nope').code, 1);
+  assert.equal(run('--seed').code, 1);
+  assert.equal(run('--tag', 'p x').code, 1);
+});

@@ -30,7 +30,7 @@
   "sideEffects": false,
   "scripts": {
     "build": "node scripts/build.js",
-    "test": "node --test test/"
+    "test": "node --test test/*.test.js"
   },
   "keywords": [
     "urdu",
