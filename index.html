@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urdu Lorem Ipsum: Urdu and Roman Urdu placeholder text</title>
+  <meta name="description" content="Free Urdu lorem ipsum tool: make Urdu dummy text or Roman Urdu placeholder text as words, sentences, paragraphs or list items, with Urdu punctuation, HTML tags, RTL preview and one-click copy.">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0b1412" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <link rel="canonical" href="https://asimcreative.github.io/lorem-ipsum-urdu/">
+  <link rel="icon" href="demo/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="lorem-ipsum-urdu">
+  <meta property="og:title" content="Urdu Lorem Ipsum: Urdu and Roman Urdu placeholder text">
+  <meta property="og:description" content="Urdu dummy text for designs and websites: words, sentences, paragraphs or list items in Urdu script or Roman Urdu, with HTML tags and copy.">
+  <meta property="og:url" content="https://asimcreative.github.io/lorem-ipsum-urdu/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ur_PK">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Urdu Lorem Ipsum: Urdu and Roman Urdu placeholder text">
+  <meta name="twitter:description" content="Urdu dummy text for designs and websites: words, sentences, paragraphs or list items in Urdu script or Roman Urdu.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Urdu Lorem Ipsum",
+    "url": "https://asimcreative.github.io/lorem-ipsum-urdu/",
+    "description": "Urdu and Roman Urdu placeholder text as words, sentences, paragraphs or list items.",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "inLanguage": ["en", "ur"],
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PKR" },
+    "author": { "@type": "Person", "name": "Muhammad Asim Saleem", "url": "https://www.asimsaleem.dev" }
+  }
+  </script>
+
+  <script>
+    // Apply the saved theme before the first paint.
+    try {
+      var saved = localStorage.getItem('liu-theme');
+      if (saved === 'light' || saved === 'dark') document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="demo/demo.css">
+  <script type="module" src="demo/demo.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#tool">Skip to the tool</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="lorem-ipsum-urdu home">
+        <img src="demo/favicon.svg" alt="" width="32" height="32">
+        <span>lorem-ipsum-urdu</span>
+      </a>
+      <nav class="header-nav" aria-label="Main">
+        <a href="#code">Use in code</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/asimcreative/lorem-ipsum-urdu">GitHub</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <h1>Urdu Lorem Ipsum</h1>
+      <p class="lead">Urdu placeholder text for designs, mockups and websites. Make dummy text in <span lang="ur" dir="rtl" class="ur-inline">اردو</span> script or Roman Urdu as words, sentences, paragraphs or list items, with proper Urdu punctuation, HTML tags and a right-to-left preview.</p>
+      <p class="hero-ur" lang="ur" dir="rtl">یہ ایک نمونے کی عبارت ہے جو صرف جگہ بھرنے کے لیے لکھی گئی ہے۔</p>
+    </section>
+
+    <section id="tool" class="wrap tool" aria-labelledby="tool-title">
+      <h2 id="tool-title" class="sr-only">Placeholder text tool</h2>
+
+      <form class="card controls" id="controls" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="count">How many</label>
+            <input id="count" name="count" type="number" inputmode="numeric" min="1" max="200" value="3" required aria-describedby="count-hint">
+            <small id="count-hint" class="hint">1 to 200</small>
+          </div>
+          <div class="field">
+            <label for="units">Of what</label>
+            <select id="units" name="units">
+              <option value="paragraphs">Paragraphs</option>
+              <option value="sentences">Sentences</option>
+              <option value="words">Words</option>
+              <option value="items">List items</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset class="segmented">
+          <legend>Script</legend>
+          <label><input type="radio" name="script" value="ur" checked> <span>Urdu <span lang="ur" class="ur-inline">اردو</span></span></label>
+          <label><input type="radio" name="script" value="roman"> <span>Roman Urdu</span></label>
+        </fieldset>
+
+        <label class="check"><input type="checkbox" name="classic" id="classic" checked> Start with <span lang="ur" class="ur-inline">“یہ ایک نمونے کی عبارت ہے…”</span></label>
+
+        <fieldset class="group">
+          <legend>HTML</legend>
+          <label class="check"><input type="checkbox" name="html" id="html"> Wrap in HTML tags</label>
+          <div class="field-row" id="html-options">
+            <div class="field">
+              <label for="tag">Tag</label>
+              <select id="tag" name="tag">
+                <option value="auto">Auto (p or li)</option>
+                <option value="p">p</option>
+                <option value="h1">h1</option>
+                <option value="h2">h2</option>
+                <option value="h3">h3</option>
+                <option value="li">li</option>
+                <option value="blockquote">blockquote</option>
+                <option value="div">div</option>
+                <option value="span">span</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="listTag">List</label>
+              <select id="listTag" name="listTag">
+                <option value="ul">ul (bullets)</option>
+                <option value="ol">ol (numbers)</option>
+              </select>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" name="attributes" id="attributes"> Add <code>lang</code> and <code>dir</code> attributes</label>
+        </fieldset>
+
+        <div class="field">
+          <label for="seed">Seed</label>
+          <div class="seed-row">
+            <input id="seed" name="seed" type="text" autocomplete="off" spellcheck="false" aria-describedby="seed-hint">
+            <button type="button" class="btn" id="new-text">New text</button>
+          </div>
+          <small id="seed-hint" class="hint">The same seed and settings always give the same text. Share the page link to share them.</small>
+        </div>
+      </form>
+
+      <div class="card output">
+        <div class="output-bar">
+          <div class="tabs" role="tablist" aria-label="Output view">
+            <button type="button" role="tab" id="tab-preview" aria-controls="panel-preview" aria-selected="true">Preview</button>
+            <button type="button" role="tab" id="tab-source" aria-controls="panel-source" aria-selected="false" tabindex="-1">Source</button>
+          </div>
+          <button type="button" class="btn btn-primary" id="copy">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            <span id="copy-label">Copy text</span>
+          </button>
+        </div>
+        <div class="panel preview" id="panel-preview" role="tabpanel" aria-labelledby="tab-preview" lang="ur" dir="rtl" tabindex="0"></div>
+        <div class="panel" id="panel-source" role="tabpanel" aria-labelledby="tab-source" hidden>
+          <label for="source" class="sr-only">Text to copy</label>
+          <textarea id="source" readonly spellcheck="false" lang="ur" dir="rtl"></textarea>
+        </div>
+        <p class="stats" id="stats" aria-live="off"></p>
+      </div>
+    </section>
+
+    <section id="code" class="wrap prose" aria-labelledby="code-title">
+      <h2 id="code-title">Use it in code</h2>
+      <p>The same text is available as a tiny JavaScript library with no dependencies, plus a command line tool.</p>
+      <pre><code>npm install @asimcreative/lorem-ipsum-urdu</code></pre>
+      <pre><code>import { paragraphs, words, items } from '@asimcreative/lorem-ipsum-urdu';
+
+paragraphs(2, { startWithClassic: true });
+words(12, { roman: true });
+items(5, { html: true, listTag: 'ol', seed: 'karachi' });</code></pre>
+      <pre><code>npx @asimcreative/lorem-ipsum-urdu 3 paragraphs --roman --html</code></pre>
+      <p>Script tag: load <code>dist/lorem-ipsum-urdu.umd.js</code> and call <code>loremUrdu.paragraphs(3)</code>. See the <a href="https://github.com/asimcreative/lorem-ipsum-urdu#readme">README</a> for every option.</p>
+    </section>
+
+    <section id="faq" class="wrap prose" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <details>
+        <summary>Is the text real Urdu?</summary>
+        <p>Every word is a real, everyday Urdu word (home, garden, rain, book, tea and so on), arranged in Urdu word order with Urdu full stops, commas and question marks. The sentences do not mean anything, which is the point of placeholder text: readers look at the layout, not the words.</p>
+      </details>
+      <details>
+        <summary>What is Roman Urdu mode?</summary>
+        <p>The same words written in Latin letters, the way Urdu is typed in chats and SMS: <em>Ye aik namoonay ki ibaarat hai.</em> With the same seed, the Roman text is a word-for-word transliteration of the Urdu text.</p>
+      </details>
+      <details>
+        <summary>Which font does the preview use?</summary>
+        <p>The page loads no web fonts. It uses Noto Nastaliq Urdu or Jameel Noori Nastaleeq if you have them installed, then the Urdu or Arabic fonts that ship with your system.</p>
+      </details>
+      <details>
+        <summary>Is anything sent to a server?</summary>
+        <p>No. The text is made in your browser. The page has no trackers, cookies or analytics; only your theme choice is saved in local storage.</p>
+      </details>
+      <details>
+        <summary>Can I use the text in commercial projects?</summary>
+        <p>Yes. The library, the word list and the text it makes are MIT licensed.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/lorem-ipsum-urdu">Source on GitHub</a> &middot; MIT License</p>
+      <p><a href="https://www.npmjs.com/package/@asimcreative/lorem-ipsum-urdu">npm</a> &middot; <a href="https://github.com/asimcreative/lorem-ipsum-urdu/blob/main/CHANGELOG.md">Changelog</a></p>
+    </div>
+  </footer>
+
+  <p class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></p>
+</body>
+</html>
