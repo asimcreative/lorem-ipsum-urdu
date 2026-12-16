@@ -1,0 +1,61 @@
+{
+  "name": "@asimcreative/lorem-ipsum-urdu",
+  "version": "1.0.0",
+  "description": "Urdu lorem ipsum: placeholder and dummy text in Urdu script or Roman Urdu. Words, sentences, paragraphs and list items with Urdu punctuation, HTML tags, seeds for repeatable output and a CLI. No dependencies.",
+  "type": "module",
+  "main": "dist/lorem-ipsum-urdu.umd.js",
+  "module": "dist/lorem-ipsum-urdu.mjs",
+  "unpkg": "dist/lorem-ipsum-urdu.umd.js",
+  "jsdelivr": "dist/lorem-ipsum-urdu.umd.js",
+  "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/lorem-ipsum-urdu.mjs",
+      "require": "./dist/lorem-ipsum-urdu.umd.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "lorem-urdu": "bin/lorem-urdu.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "urdu",
+    "lorem ipsum",
+    "urdu lorem ipsum",
+    "placeholder text",
+    "dummy text",
+    "roman urdu",
+    "rtl",
+    "pakistan"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "MIT",
+  "homepage": "https://asimcreative.github.io/lorem-ipsum-urdu/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asimcreative/lorem-ipsum-urdu.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asimcreative/lorem-ipsum-urdu/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
