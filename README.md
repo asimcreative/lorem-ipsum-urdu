@@ -2,11 +2,7 @@
 
 Urdu lorem ipsum for designers and developers: Urdu placeholder text and dummy text in Urdu script (اردو) or Roman Urdu, as words, sentences, paragraphs or list items. Real everyday Urdu words, Urdu punctuation (۔ ، ؟), HTML tags, seeds for repeatable text, a right-to-left preview site with a copy button, a JavaScript library and a CLI. No dependencies.
 
-[![CI](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml)
-[![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json)
-[![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts)
-[![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml) [![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json) [![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts) [![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Live demo:** https://asimcreative.github.io/lorem-ipsum-urdu/
 
@@ -159,20 +155,15 @@ The word list uses the Urdu letters ی ک ہ (not the Arabic look-alikes ي ك �
 
 ## FAQ
 
-**Is this real Urdu or random letters?**
-Real words in Urdu word order with Urdu punctuation. The sentences do not mean anything on purpose: placeholder text should show the layout, not distract with content.
+**Is this real Urdu or random letters?** Real words in Urdu word order with Urdu punctuation. The sentences do not mean anything on purpose: placeholder text should show the layout, not distract with content.
 
-**Why not just use Latin "Lorem ipsum" in an Urdu design?**
-Latin text is left to right, much shorter per line and has no Nastaliq ligatures, so it hides problems with line height, alignment, wrapping and fonts. Urdu dummy text shows them early.
+**Why not just use Latin "Lorem ipsum" in an Urdu design?** Latin text is left to right, much shorter per line and has no Nastaliq ligatures, so it hides problems with line height, alignment, wrapping and fonts. Urdu dummy text shows them early.
 
-**Is the word list safe for client work?**
-Yes. It only has neutral, everyday words: no religious, political, offensive or sensitive terms.
+**Is the word list safe for client work?** Yes. It only has neutral, everyday words: no religious, political, offensive or sensitive terms.
 
-**Can I get the same text again?**
-Pass a `seed` (number or string). The preview site keeps the seed and settings in the page link, so you can share the exact text.
+**Can I get the same text again?** Pass a `seed` (number or string). The preview site keeps the seed and settings in the page link, so you can share the exact text.
 
-**Does it work in Node and in the browser?**
-Yes: ES module, CommonJS and a UMD build for a script tag, with no dependencies. Node 18 or newer.
+**Does it work in Node and in the browser?** Yes: ES module, CommonJS and a UMD build for a script tag, with no dependencies. Node 18 or newer.
 
 ## Development
 
