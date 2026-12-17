@@ -1,10 +1,14 @@
-# lorem-ipsum-urdu: Urdu Lorem Ipsum and Roman Urdu placeholder text
+# Urdu Lorem Ipsum Generator: Urdu and Roman Urdu dummy text (JavaScript library and CLI)
 
-Urdu lorem ipsum for designers and developers: Urdu placeholder text and dummy text in Urdu script (اردو) or Roman Urdu, as words, sentences, paragraphs or list items. Real everyday Urdu words, Urdu punctuation (۔ ، ؟), HTML tags, seeds for repeatable text, a right-to-left preview site with a copy button, a JavaScript library and a CLI. No dependencies.
+Urdu Lorem Ipsum is a free, open-source Urdu lorem ipsum generator for designers and developers that makes Urdu placeholder text in Urdu script (اردو) or Roman Urdu, as words, sentences, paragraphs or list items. It is built by [Muhammad Asim Saleem](https://www.asimsaleem.dev) and comes as an online tool with a right-to-left preview and a copy button, a JavaScript library and a CLI, with no dependencies.
 
 [![CI](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml) [![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json) [![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts) [![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Live demo:** https://asimcreative.github.io/lorem-ipsum-urdu/
+**Live demo:** https://asimcreative.github.io/lorem-ipsum-urdu/ · **Install:** `npm install github:asimcreative/lorem-ipsum-urdu`
+
+[![Urdu Lorem Ipsum Generator: settings on the left, three paragraphs of Urdu placeholder text in a right-to-left preview on the right](docs/screenshot.webp)](https://asimcreative.github.io/lorem-ipsum-urdu/)
+
+It uses real everyday Urdu words, Urdu punctuation (۔ ، ؟), optional HTML tags and seeds for repeatable text.
 
 ```js
 import { paragraphs } from '@asimcreative/lorem-ipsum-urdu';
@@ -155,15 +159,33 @@ The word list uses the Urdu letters ی ک ہ (not the Arabic look-alikes ي ك �
 
 ## FAQ
 
-**Is this real Urdu or random letters?** Real words in Urdu word order with Urdu punctuation. The sentences do not mean anything on purpose: placeholder text should show the layout, not distract with content.
+### What is Urdu lorem ipsum?
 
-**Why not just use Latin "Lorem ipsum" in an Urdu design?** Latin text is left to right, much shorter per line and has no Nastaliq ligatures, so it hides problems with line height, alignment, wrapping and fonts. Urdu dummy text shows them early.
+Urdu lorem ipsum is placeholder (dummy) text written in Urdu, used to fill a design before the real copy is ready. This generator makes it from real Urdu words in Urdu word order with Urdu punctuation, so it looks and wraps like real Urdu text.
 
-**Is the word list safe for client work?** Yes. It only has neutral, everyday words: no religious, political, offensive or sensitive terms.
+### Is this real Urdu or random letters?
 
-**Can I get the same text again?** Pass a `seed` (number or string). The preview site keeps the seed and settings in the page link, so you can share the exact text.
+Real words in Urdu word order with Urdu punctuation. The sentences do not mean anything on purpose: placeholder text should show the layout, not distract with content.
 
-**Does it work in Node and in the browser?** Yes: ES module, CommonJS and a UMD build for a script tag, with no dependencies. Node 18 or newer.
+### Why not just use Latin "Lorem ipsum" in an Urdu design?
+
+Latin text is left to right, much shorter per line and has no Nastaliq ligatures, so it hides problems with line height, alignment, wrapping and fonts. Urdu dummy text shows them early.
+
+### Can it make Roman Urdu dummy text?
+
+Yes. Turn on Roman Urdu (`roman: true` or `--roman`) to get the same words in Latin letters, the way Urdu is typed in chats and SMS. With the same seed, the Roman text is a word-for-word transliteration of the Urdu text.
+
+### Is it free, and is the word list safe for client work?
+
+Yes. The tool, library and word list are free under the MIT licence, and the word list only has neutral, everyday words: no religious, political, offensive or sensitive terms.
+
+### Can I get the same text again?
+
+Pass a `seed` (number or string). The preview site keeps the seed and settings in the page link, so you can share the exact text.
+
+### Does it work in Node and in the browser?
+
+Yes: ES module, CommonJS and a UMD build for a script tag, with no dependencies. Node 18 or newer. The online tool runs in your browser and sends nothing to a server.
 
 ## Development
 
@@ -178,4 +200,4 @@ npm run build   # rebuild dist/ from src/ (no tools needed besides Node)
 
 [MIT](LICENSE) © 2026 Muhammad Asim Saleem
 
-Built by [Asim Saleem](https://www.asimsaleem.dev)
+Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev)
