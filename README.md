@@ -2,6 +2,7 @@
 
 Urdu lorem ipsum for designers and developers: Urdu placeholder text and dummy text in Urdu script (اردو) or Roman Urdu, as words, sentences, paragraphs or list items. Real everyday Urdu words, Urdu punctuation (۔ ، ؟), HTML tags, seeds for repeatable text, a right-to-left preview site with a copy button, a JavaScript library and a CLI. No dependencies.
 
+[![CI](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml)
 [![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json)
 [![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts)
 [![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl)
