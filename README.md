@@ -132,8 +132,8 @@ lorem-urdu 4 sentences --json > fixtures.json
 | `-r`, `--roman` | Roman Urdu |
 | `--html` | Wrap in HTML tags |
 | `--tag <name>` | Tag for each block (implies `--html`) |
-| `--ol` | `<ol>` instead of `<ul>` |
-| `--attrs` | Add `lang` and `dir` |
+| `--ol` | `<ol>` instead of `<ul>` (implies `--html`) |
+| `--attrs` | Add `lang` and `dir` (implies `--html`) |
 | `-s`, `--seed <seed>` | Repeatable output |
 | `-c`, `--classic` | Start with the fixed opening sentence |
 | `--opening <text>` | Your own opening sentence |

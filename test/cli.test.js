@@ -37,6 +37,17 @@ test('--tag implies --html', () => {
   assert.match(run('1', 'paragraphs', '--tag', 'h2').out, /^<h2>.+<\/h2>\n$/u);
 });
 
+test('--ol and --attrs imply --html', () => {
+  assert.equal(
+    run('3', 'items', '--ol', '-s', '4').out,
+    lorem({ count: 3, units: 'items', html: true, listTag: 'ol', seed: 4 }) + '\n'
+  );
+  assert.match(run('3', 'items', '--ol', '-s', '4').out, /^<ol>\n/);
+  assert.match(run('1', 'paragraphs', '--attrs', '-s', '4').out, /^<p lang="ur" dir="rtl">.+<\/p>\n$/u);
+  // --json still prints the plain units.
+  assert.ok(Array.isArray(JSON.parse(run('2', 'items', '--ol', '--json').out)));
+});
+
 test('--classic and --opening', () => {
   assert.ok(run('1', 'paragraph', '--classic').out.startsWith(CLASSIC.ur));
   assert.ok(run('1', 'paragraph', '-c', '-r').out.startsWith(CLASSIC.roman));
