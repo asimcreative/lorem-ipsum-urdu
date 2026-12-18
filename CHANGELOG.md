@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- CLI: `--ol` and `--attrs` now imply `--html`, like `--tag` already did. On their own they used to print plain text and were silently ignored, so `lorem-urdu 5 items --ol` showed no list.
+
 ## 1.0.1 - 2026-12-16
 
 ### Changed

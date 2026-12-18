@@ -17,8 +17,8 @@ Options:
   -r, --roman        Roman Urdu instead of Urdu script
       --html         wrap the output in HTML tags
       --tag <name>   HTML tag for each block (default p, or li for items)
-      --ol           use <ol> instead of <ul> around list items
-      --attrs        add lang and dir attributes to HTML elements
+      --ol           use <ol> instead of <ul> around list items (implies --html)
+      --attrs        add lang and dir attributes to HTML elements (implies --html)
   -s, --seed <seed>  seed for repeatable output
   -c, --classic      start with the fixed opening sentence
       --opening <t>  your own opening sentence (implies --classic)
@@ -65,9 +65,11 @@ function parseArgs(argv) {
         break;
       case '--ol':
         options.listTag = 'ol';
+        options.html = true;
         break;
       case '--attrs':
         options.attributes = true;
+        options.html = true;
         break;
       case '-s':
       case '--seed':
