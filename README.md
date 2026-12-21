@@ -50,7 +50,7 @@ const { paragraphs } = require('@asimcreative/lorem-ipsum-urdu');
 ### Script tag
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/asimcreative/lorem-ipsum-urdu@v1.0.1/dist/lorem-ipsum-urdu.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/asimcreative/lorem-ipsum-urdu@v1.1.0/dist/lorem-ipsum-urdu.umd.js"></script>
 <script>
   document.querySelector('#intro').textContent = loremUrdu.sentences(2);
 </script>

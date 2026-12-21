@@ -1,4 +1,4 @@
-/*! lorem-ipsum-urdu v1.0.1 | MIT License | (c) 2026 Muhammad Asim Saleem | https://github.com/asimcreative/lorem-ipsum-urdu */
+/*! lorem-ipsum-urdu v1.1.0 | MIT License | (c) 2026 Muhammad Asim Saleem | https://github.com/asimcreative/lorem-ipsum-urdu */
 (function (root, factory) {
   if (typeof exports === 'object' && typeof module !== 'undefined') module.exports = factory();
   else if (typeof define === 'function' && define.amd) define(factory);
