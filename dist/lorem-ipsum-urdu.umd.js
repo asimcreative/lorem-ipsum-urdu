@@ -811,7 +811,9 @@ function checkRange(value, name, lowest) {
 }
 
 function normalise(options) {
-  const o = { ...DEFAULTS, ...options };
+  // An option set to undefined means "not given", so it must not hide the default.
+  const given = Object.entries(options).filter(([, value]) => value !== undefined);
+  const o = { ...DEFAULTS, ...Object.fromEntries(given) };
 
   const units = UNIT_ALIASES[String(o.units).toLowerCase()];
   if (!units) throw new TypeError(`lorem-ipsum-urdu: unknown units ${JSON.stringify(o.units)}, use one of ${UNITS.join(', ')}`);
