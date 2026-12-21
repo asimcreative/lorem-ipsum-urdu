@@ -59,6 +59,21 @@ test('--json prints an array', () => {
   assert.deepEqual(list, lorem({ count: 4, units: 'sentences', format: 'array', seed: 3 }));
 });
 
+test('--option=value works like --option value', () => {
+  assert.equal(run('2', 'sentences', '--seed=lahore').out, run('2', 'sentences', '--seed', 'lahore').out);
+  assert.equal(run('2', 'sentences', '--seed=7').out, lorem({ count: 2, units: 'sentences', seed: 7 }) + '\n');
+  assert.match(run('1', 'paragraph', '--tag=h2').out, /^<h2>.+<\/h2>\n$/u);
+  // Only the first "=" separates the name from the value.
+  assert.equal(run('1', 'sentence', '--opening=a = b.').out, 'a = b.\n');
+});
+
+test('"=" on an unknown option or a flag is an error that names the option', () => {
+  assert.match(run('--nope=1').err, /unknown option --nope\n/);
+  const flag = run('--html=no');
+  assert.equal(flag.code, 1);
+  assert.match(flag.err, /--html does not take a value/);
+});
+
 test('help and version', () => {
   assert.match(run('--help').out, /Usage: lorem-urdu/);
   assert.match(run('-v').out, /^\d+\.\d+\.\d+\n$/);

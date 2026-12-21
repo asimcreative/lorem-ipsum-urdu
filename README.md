@@ -140,6 +140,8 @@ lorem-urdu 4 sentences --json > fixtures.json
 | `--json` | Print a JSON array |
 | `-h`, `--help` / `-v`, `--version` | Help and version |
 
+Values can follow a space or an equals sign: `--seed lahore` and `--seed=lahore` do the same thing.
+
 ## Urdu script and RTL
 
 Urdu is written right to left. When you place the text in a page, set the direction and language so browsers pick the right font, alignment and line breaking:

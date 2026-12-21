@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## Unreleased
 
+### Added
+
+- CLI: options that take a value also accept it after an equals sign, as in `--seed=karachi`, `--tag=h2` or `--opening="..."`. These were rejected as unknown options. A value on an on/off option, such as `--html=no`, is an error.
+
 ### Fixed
 
 - CLI: `--ol` and `--attrs` now imply `--html`, like `--tag` already did. On their own they used to print plain text and were silently ignored, so `lorem-urdu 5 items --ol` showed no list.

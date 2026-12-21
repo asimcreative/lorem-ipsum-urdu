@@ -26,6 +26,8 @@ Options:
   -h, --help         show this help
   -v, --version      show the version
 
+A value can also be joined with "=", for example --seed=karachi.
+
 Examples:
   lorem-urdu 2 paragraphs --classic
   lorem-urdu 12 words --roman
@@ -33,14 +35,20 @@ Examples:
   lorem-urdu 3 sentences --seed karachi
 `;
 
+// Long options that are switched on by their name alone.
+const FLAGS = new Set(['--help', '--version', '--roman', '--html', '--ol', '--attrs', '--classic', '--json']);
+
 function parseArgs(argv) {
   const options = {};
   const positional = [];
   let json = false;
 
   for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
+    // "--seed=karachi" means the same as "--seed karachi".
+    const [, arg, inline] = /^(--[^=]+)=([\s\S]*)$/.exec(argv[i]) || [null, argv[i], undefined];
+    if (inline !== undefined && FLAGS.has(arg)) throw new Error(`${arg} does not take a value`);
     const value = () => {
+      if (inline !== undefined) return inline;
       const next = argv[++i];
       if (next === undefined) throw new Error(`${arg} needs a value`);
       return next;
