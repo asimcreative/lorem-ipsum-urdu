@@ -155,6 +155,14 @@ test('rejects bad options', () => {
   assert.throws(() => lorem({ opening: 5 }), TypeError);
 });
 
+test('an option set to undefined falls back to its default', () => {
+  const settings = {}; // such as optional values from a form or a config file
+  const text = lorem({ seed: 7, count: settings.count, units: settings.units, listTag: settings.listTag, wordsPerSentence: settings.range });
+  assert.equal(text, lorem({ seed: 7 }));
+  assert.equal(items(2, { seed: 7, format: undefined }), items(2, { seed: 7 }));
+  assert.throws(() => lorem({ count: null }), RangeError, 'null is still a mistake');
+});
+
 test('createRandom is repeatable and in range', () => {
   const a = createRandom(123);
   const b = createRandom(123);

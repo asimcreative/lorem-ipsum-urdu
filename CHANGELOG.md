@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Fixed
 
 - CLI: `--ol` and `--attrs` now imply `--html`, like `--tag` already did. On their own they used to print plain text and were silently ignored, so `lorem-urdu 5 items --ol` showed no list.
+- An option set to `undefined`, such as `lorem({ count: settings.count })` with no count configured, now means "use the default". It used to hide the default and throw, for example `"count" must be a whole number from 0 to 10000`.
 
 ## 1.0.1 - 2026-12-16
 
