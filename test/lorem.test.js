@@ -184,3 +184,10 @@ test('default export carries every function', () => {
   }
   assert.ok(Array.isArray(loremUrdu.wordList));
 });
+
+test('an empty or blank opening is rejected', () => {
+  for (const opening of ['', '   ']) {
+    assert.throws(() => lorem({ units: 'sentences', count: 2, startWithClassic: true, opening }), RangeError);
+    assert.throws(() => lorem({ units: 'items', count: 2, opening }), RangeError);
+  }
+});
