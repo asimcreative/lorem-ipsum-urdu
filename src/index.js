@@ -77,6 +77,9 @@ function normalise(options) {
   if (o.opening !== undefined && typeof o.opening !== 'string') {
     throw new TypeError('lorem-ipsum-urdu: "opening" must be a string');
   }
+  if (o.opening !== undefined && o.opening.trim() === '') {
+    throw new RangeError('lorem-ipsum-urdu: "opening" must not be empty or only spaces');
+  }
   return o;
 }
 
