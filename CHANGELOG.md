@@ -10,6 +10,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## 1.1.0 - 2026-12-21
 
+Published to npm as `@asimcreative/lorem-ipsum-urdu`.
+
 ### Added
 
 - CLI: options that take a value also accept it after an equals sign, as in `--seed=karachi`, `--tag=h2` or `--opening="..."`. These were rejected as unknown options. A value on an on/off option, such as `--html=no`, is an error.

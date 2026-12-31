@@ -2,9 +2,9 @@
 
 Urdu Lorem Ipsum is a free, open-source Urdu lorem ipsum generator for designers and developers that makes Urdu placeholder text in Urdu script (اردو) or Roman Urdu, as words, sentences, paragraphs or list items. It is built by [Muhammad Asim Saleem](https://www.asimsaleem.dev) and comes as an online tool with a right-to-left preview and a copy button, a JavaScript library and a CLI, with no dependencies.
 
-[![CI](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml) [![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json) [![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts) [![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/lorem-ipsum-urdu/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/@asimcreative/lorem-ipsum-urdu.svg)](https://www.npmjs.com/package/@asimcreative/lorem-ipsum-urdu) [![dependencies](https://img.shields.io/badge/dependencies-0-0a7f5a.svg)](package.json) [![types](https://img.shields.io/badge/types-included-3178c6.svg)](types/index.d.ts) [![RTL](https://img.shields.io/badge/RTL-Urdu-0a7f5a.svg)](#urdu-script-and-rtl) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Live demo:** https://asimcreative.github.io/lorem-ipsum-urdu/ · **Install:** `npm install github:asimcreative/lorem-ipsum-urdu`
+**Live demo:** https://asimcreative.github.io/lorem-ipsum-urdu/ · **Install:** `npm install @asimcreative/lorem-ipsum-urdu`
 
 [![Urdu Lorem Ipsum Generator: settings on the left, three paragraphs of Urdu placeholder text in a right-to-left preview on the right](docs/screenshot.webp)](https://asimcreative.github.io/lorem-ipsum-urdu/)
 
@@ -36,10 +36,8 @@ paragraphs(1, { startWithClassic: true, roman: true });
 ## Install
 
 ```bash
-npm install github:asimcreative/lorem-ipsum-urdu
+npm install @asimcreative/lorem-ipsum-urdu
 ```
-
-Not on npm yet, so npm installs it straight from GitHub.
 
 ```js
 import { lorem, words, sentences, paragraphs, items } from '@asimcreative/lorem-ipsum-urdu';
@@ -114,10 +112,10 @@ How the units join: words and sentences with spaces, paragraphs with a blank lin
 ## Command line
 
 ```bash
-npx github:asimcreative/lorem-ipsum-urdu 3 paragraphs --classic
+npx @asimcreative/lorem-ipsum-urdu 3 paragraphs --classic
 ```
 
-Installed globally (`npm install -g github:asimcreative/lorem-ipsum-urdu`) the command is `lorem-urdu`:
+Installed globally (`npm install -g @asimcreative/lorem-ipsum-urdu`) the command is `lorem-urdu`:
 
 ```bash
 lorem-urdu 12 words --roman
